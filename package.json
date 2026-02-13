@@ -1,0 +1,19 @@
+{
+  "name": "claude-profiles",
+  "version": "1.0.0",
+  "description": "Switch between Claude Code MAX subscription accounts",
+  "type": "module",
+  "bin": {
+    "claude-profiles": "./cli.ts"
+  },
+  "files": ["cli.ts", "README.md", "LICENSE"],
+  "keywords": ["claude", "anthropic", "claude-code", "profile", "multi-account", "oauth", "cli"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danielmiessler/claude-profiles.git"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
